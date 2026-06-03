@@ -4,6 +4,6 @@ import kotlin.test.assertTrue
 class LibWorldTest {
     @Test
     fun doTest() {
-        assertTrue(getWorld().contains("Submodule"))
+        assertTrue(getWorld().contains("test-Submodule"))
     }
 }

@@ -1,0 +1,4 @@
+JetBrains Amper version 0.10.0 (21d29c8, 2026-03-30)
+running on Mac OS X 26.5 jvm arch aarch64
+
+00:01.867 INFO  commonizeNativeDistribution NativeDistributionCommonizerCache Calculating cache state for [(ios_arm64,ios_simulator_arm64,ios_x64)]
